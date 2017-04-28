@@ -1,0 +1,1 @@
+The file is formatted as a list of objects. All location objects are stored in the `location` array. Each location has a `title`,`latitude`,and `longitude` element. Some location objects have a `rooms` element. `rooms` is an array of `floor` objects. Each `floor` object is made up of the number representing it and an array of the classrooms on the floor. 
