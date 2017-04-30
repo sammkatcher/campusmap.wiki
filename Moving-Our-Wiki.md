@@ -1,0 +1,1 @@
+We moved our wiki to [here](https://rcos.io/projects/katchs2/campusmap/profile).
